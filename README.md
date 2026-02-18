@@ -1,76 +1,119 @@
-<h1 align="center">Hi 👋, I'm Bsrat Mulugeta</h1>
-<h3 align="center">A Fullstack & Backend Developer | Python & Django Enthusiast</h3>
+<h1 align="center">Bsrat Mulugeta</h1>
+<h3 align="center">
+Lead Backend & Full-Stack Engineer • Payments • Scalable Systems
+</h3>
 
 <p align="center">
-  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/7ed7d5ca074b48b328150e5a231e8d1f.gif" width="400" alt="coding gif"/>
+I design, stabilize, and deliver production-grade backend systems — with a strong focus on
+<strong>financial correctness</strong>, <strong>data integrity</strong>, and <strong>system reliability</strong>.
 </p>
 
 ---
 
-- 🔭 Currently working on: **Backend | Full-Stack Projects**
-- 🌱 Learning: **Node.js, Express, MongoDB, React**, and advanced **PostgreSQL**
-- 💼 Available for: **Full-Stack roles, Backend roles, freelance web apps, API integrations**
-- 💬 Ask me about: **Django, PostgreSQL, REST APIs, Python**
-- 📫 Reach me: **bsratmulugeta06@gmail.com**
+## What I Do
+
+- Architect and deliver **payment-critical platforms** handling real money and real users
+- Design **concurrency-safe booking and inventory systems**
+- Enforce **data integrity** using atomic transactions and database-level guarantees
+- Build **secure, role-based APIs** with strict authorization boundaries
+- Own backend delivery end-to-end: architecture, implementation, stabilization, and deployment
+
+I’ve taken over **high-risk, failing systems** and turned them into **enterprise-ready platforms**
+under aggressive deadlines.
 
 ---
 
-### 🌐 Connect with Me
+## Core Expertise
+
+### Backend & Architecture
+- Python, Django, Django REST Framework
+- Clean Architecture, Service–Repository Pattern
+- Atomic transactions, concurrency control, row-level locking
+
+### Payments & Financial Systems
+- Payment gateway integration (e.g. Chapa)
+- Split payments & platform fee routing
+- Financial integrity, reconciliation safety, and failure handling
+
+### Databases
+- PostgreSQL
+- Transaction isolation & consistency guarantees
+- Performance optimization under concurrent load
+
+### Async & Infrastructure
+- Celery, Redis, background job processing
+- Docker, containerized environments
+- Production-ready deployment workflows
+
+### Security
+- JWT authentication
+- Role-Based Access Control (RBAC)
+- API-level authorization & zero-trust enforcement
+
+### Frontend Integration
+- React, Vite
+- API-driven, component-based integration
+
+---
+
+## Selected Work
+
+### Enterprise Booking & Payment Platform
+**Lead Backend Engineer**
+
+- Architected a full booking ecosystem covering hotels, guesthouses, and event spaces
+- Implemented atomic booking guarantees to prevent double-booking
+- Built real-time split-payment logic routing vendor revenue and platform fees
+- Designed RBAC for multiple operational roles (admin, owner, front desk, end-user)
+- Introduced asynchronous processing for booking expiration and availability sync
+
+**Tech:** Django, PostgreSQL, Celery, Redis, Docker, React, JWT
+**Code:** Live at https://michotmarefia.com/
+
+---
+
+### Hotel Management System
+**Full-Stack Engineer**
+
+- Built a full-scale hotel operations platform (booking, pricing, staff workflows)
+- Designed REST APIs and modern frontend integration
+- Focused on real-world operational correctness over demo features
+
+**Tech:** Django, PostgreSQL, React
+**Code:** Private (available upon request)
+
+---
+
+### EkubNow — Digital ROSCA Platform
+**Backend Engineer**
+
+- Developed backend systems for group savings and scheduled financial draws
+- Emphasized predictability, correctness, and trust in financial flows
+
+**Tech:** Django, PostgreSQL, React, Vite  
+**Code:** Private (available upon request)
+
+---
+
+## Tools I Actually Use
+
 <p align="left">
-  <a href="https://linkedin.com/in/bsrat-mulugeta-03302a376" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="30" />
-  </a>
-  <a href="https://instagram.com/bsrat_06" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="30" />
-  </a>
-  <a href="https://bsrat.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-bsrat.dev-blue?style=flat&logo=google-chrome" alt="Portfolio" />
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" />
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" />
 </p>
 
 ---
 
-### 🛠️ Languages & Tools
+## Contact
 
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
-  </a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-  </a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="40" />
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" />
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" />
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" />
-  </a>
-  <a href="https://heroku.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="Heroku" width="40" />
-  </a>
-</p>
+- 📫 **Email:** bsratmulugeta06@gmail.com  
+- 💼 **LinkedIn:** https://linkedin.com/in/bsrat-mulugeta-03302a376  
+- 🌐 **Portfolio:** https://bsrat.dev
 
 ---
 
-> ⚡ *"I believe in building scalable, efficient, and maintainable systems that solve real-world problems."*
+> *I don’t chase features. I design systems that survive production.*
