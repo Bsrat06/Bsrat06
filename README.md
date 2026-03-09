@@ -1,6 +1,6 @@
 <h1 align="center">Bsrat Mulugeta</h1>
 <h3 align="center">
-Lead Backend & Full-Stack Engineer • Payments • Scalable Systems
+Backend & Full-Stack Engineer • Payments • Scalable Systems
 </h3>
 
 <p align="center">
