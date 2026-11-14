@@ -1,119 +1,110 @@
-<h1 align="center">Bsrat Mulugeta</h1>
-<h3 align="center">
-Backend & Full-Stack Engineer • Payments • Scalable Systems
-</h3>
+ <h1 align="center">Bsrat Mulugeta</h1>
+<h3 align="center">Backend & Full-Stack Software Engineer</h3>
 
 <p align="center">
-I design, stabilize, and deliver production-grade backend systems — with a strong focus on
-<strong>financial correctness</strong>, <strong>data integrity</strong>, and <strong>system reliability</strong>.
+  Building reliable applications, backend systems, and payment integrations.
+</p>
+
+<p align="center">
+  <a href="https://bsrat.dev">Portfolio</a> •
+  <a href="https://linkedin.com/in/bsrat-mulugeta-03302a376">LinkedIn</a> •
+  <a href="mailto:bsratmulugeta06@gmail.com">Email</a>
 </p>
 
 ---
 
-## What I Do
+## About Me
 
-- Architect and deliver **payment-critical platforms** handling real money and real users
-- Design **concurrency-safe booking and inventory systems**
-- Enforce **data integrity** using atomic transactions and database-level guarantees
-- Build **secure, role-based APIs** with strict authorization boundaries
-- Own backend delivery end-to-end: architecture, implementation, stabilization, and deployment
+I'm a Software Engineer focused on building reliable software applications, with particular experience in backend development, API design, database systems, and payment integrations.
 
-I’ve taken over **high-risk, failing systems** and turned them into **enterprise-ready platforms**
-under aggressive deadlines.
+I have worked across the software development lifecycle, from understanding requirements and designing system architecture to implementation, testing, and deployment.
 
----
+My engineering priorities include:
 
-## Core Expertise
+- Data integrity and transactional correctness
+- Maintainable backend architecture
+- Secure APIs and authorization
+- Reliable integrations and background processing
+- Practical solutions to real-world business problems
 
-### Backend & Architecture
-- Python, Django, Django REST Framework
-- Clean Architecture, Service–Repository Pattern
-- Atomic transactions, concurrency control, row-level locking
+## Technical Skills
 
-### Payments & Financial Systems
-- Payment gateway integration (e.g. Chapa)
-- Split payments & platform fee routing
-- Financial integrity, reconciliation safety, and failure handling
+**Languages:** Python, JavaScript, TypeScript
 
-### Databases
-- PostgreSQL
-- Transaction isolation & consistency guarantees
-- Performance optimization under concurrent load
+**Backend:** Django, Django REST Framework, FastAPI, Node.js, REST APIs
 
-### Async & Infrastructure
-- Celery, Redis, background job processing
-- Docker, containerized environments
-- Production-ready deployment workflows
+**Frontend:** React, Next.js, Vite, Tailwind CSS
 
-### Security
-- JWT authentication
-- Role-Based Access Control (RBAC)
-- API-level authorization & zero-trust enforcement
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis
 
-### Frontend Integration
-- React, Vite
-- API-driven, component-based integration
+**Processing & Infrastructure:** Celery, Docker, Linux, Git, CI/CD
 
----
+**Architecture & Security:** API Design, Database Design, Transaction Management, Concurrency Control, JWT, RBAC
 
-## Selected Work
+**Integrations:** Chapa, Payment Gateways, Webhooks
 
-### Enterprise Booking & Payment Platform
-**Lead Backend Engineer**
+## Selected Projects
 
-- Architected a full booking ecosystem covering hotels, guesthouses, and event spaces
-- Implemented atomic booking guarantees to prevent double-booking
-- Built real-time split-payment logic routing vendor revenue and platform fees
-- Designed RBAC for multiple operational roles (admin, owner, front desk, end-user)
-- Introduced asynchronous processing for booking expiration and availability sync
+### Booking & Payment Platform — Michot Marefiya
 
-**Tech:** Django, PostgreSQL, Celery, Redis, Docker, React, JWT
-**Code:** Live at https://michotmarefia.com/
+**Role:** Lead Full-Stack Developer
 
----
+A multi-tenant booking platform for hotels, guesthouses, event spaces, and other accommodation providers.
+
+- Led technical development and established the initial system architecture.
+- Developed booking and availability workflows with transactional safeguards against double-booking.
+- Integrated Chapa payments and implemented platform-fee and vendor-revenue allocation.
+- Built role-based access control for platform administrators, business owners, staff, and customers.
+- Implemented background processing for booking expiration and related workflows.
+- Worked across backend services, frontend integration, and deployment.
+
+**Technologies:** Django, Django REST Framework, PostgreSQL, Redis, Celery, React, Docker, JWT
+
+**Product:** [michotmarefia.com](https://michotmarefia.com/)
 
 ### Hotel Management System
-**Full-Stack Engineer**
 
-- Built a full-scale hotel operations platform (booking, pricing, staff workflows)
-- Designed REST APIs and modern frontend integration
-- Focused on real-world operational correctness over demo features
+**Role:** Full-Stack Developer
 
-**Tech:** Django, PostgreSQL, React
-**Code:** Private (available upon request)
+A business application focused on hotel operations and management.
 
----
+- Developed backend APIs and frontend functionality.
+- Worked on booking, pricing, and staff-management workflows.
+- Focused on practical business requirements and maintainable implementation.
+
+**Technologies:** Django, PostgreSQL, React
+
+**Code:** Private
 
 ### EkubNow — Digital ROSCA Platform
-**Backend Engineer**
 
-- Developed backend systems for group savings and scheduled financial draws
-- Emphasized predictability, correctness, and trust in financial flows
+**Role:** Backend Developer
 
-**Tech:** Django, PostgreSQL, React, Vite  
-**Code:** Private (available upon request)
+A digital platform designed to support group savings and scheduled financial contributions and draws.
 
----
+- Developed backend functionality for group savings workflows.
+- Worked with database models and API endpoints supporting financial operations.
+- Focused on consistency and predictable transaction handling.
 
-## Tools I Actually Use
+**Technologies:** Django, PostgreSQL, React, Vite
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" />
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" />
+**Code:** Private
+
+## Tools & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,typescript,javascript,react,nextjs,postgres,mysql,mongodb,redis,docker,linux,git" alt="Technologies and tools" />
 </p>
-
----
 
 ## Contact
 
-- 📫 **Email:** bsratmulugeta06@gmail.com  
-- 💼 **LinkedIn:** https://linkedin.com/in/bsrat-mulugeta-03302a376  
-- 🌐 **Portfolio:** https://bsrat.dev
+- **Email:** [bsratmulugeta06@gmail.com](mailto:bsratmulugeta06@gmail.com)
+- **LinkedIn:** [linkedin.com/in/bsrat-mulugeta-03302a376](https://linkedin.com/in/bsrat-mulugeta-03302a376)
+- **Portfolio:** [bsrat.dev](https://bsrat.dev)
+- **GitHub:** [@bsrat06](https://github.com/bsrat06)
 
 ---
 
-> *I don’t chase features. I design systems that survive production.*
+<p align="center">
+  <i>Good software is built on sound engineering decisions, not just features.</i>
+</p>
