@@ -2,7 +2,7 @@
 <h3 align="center">Backend & Full-Stack Software Engineer</h3>
 
 <p align="center">
-  Building reliable applications, backend systems, and payment integrations.
+  Building reliable applications, backend systems, and developer tools.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 I'm a Software Engineer focused on building reliable software applications, with particular experience in backend development, API design, database systems, and payment integrations.
 
-I have worked across the software development lifecycle, from understanding requirements and designing system architecture to implementation, testing, and deployment.
+I work across the software development lifecycle, from understanding requirements and designing system architecture to implementation, testing, and deployment.
 
 My engineering priorities include:
 
@@ -45,7 +45,22 @@ My engineering priorities include:
 
 ## Selected Projects
 
-### Booking & Payment Platform — Michot Marefiya
+### Keelwatch — API Observability & Synthetic Monitoring Platform
+
+**Role:** Creator & Sole Developer
+
+An API monitoring platform for tracking endpoint availability, validating responses, and identifying reliability issues.
+
+- Built API monitoring workflows for checking endpoint availability and response behavior.
+- Developed synthetic checks to validate expected API responses.
+- Designed monitoring execution, scheduling, and incident-tracking workflows.
+- Focused on reliable monitoring, actionable results, and clear visibility into API health.
+
+**Technologies:** [Replace with the actual implemented stack]
+
+**Repository:** [GitHub](https://github.com/bsrat06)
+
+### Michot Marefiya — Booking & Payment Platform
 
 **Role:** Lead Full-Stack Developer
 
