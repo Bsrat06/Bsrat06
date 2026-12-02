@@ -41,7 +41,7 @@ My engineering priorities include:
 
 **Architecture & Security:** API Design, Database Design, Transaction Management, Concurrency Control, JWT, RBAC
 
-**Integrations:** Chapa, Payment Gateways, Webhooks
+**Integrations:** Payment Gateways, Webhooks
 
 ## Selected Projects
 
